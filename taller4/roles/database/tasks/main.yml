@@ -1,5 +1,5 @@
 ---
-- name: Install MySQL
+- name: Install MySQL on AL2023
   dnf:
     name: mariadb105-server
     state: present
